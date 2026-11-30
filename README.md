@@ -23,3 +23,11 @@ Legendas na pasta `legendas/`.
 | Vídeo | Status |
 | --- | --- |
 | BPC - pode comprar carro e casa (26-11) | postado 26/11 16h (IG 18117314744171213, FB e TikTok) |
+| BPC - prazo do CadUnico mudou de novo (30-11) | postado 30/11 16h56 (IG 17908874724353029, DgYNBR8C3uO; TikTok 16h58; FB 17h03) |
+
+## Ferramentas
+
+Pasta `ferramentas/`: os scripts que montam os vídeos, guardados aqui porque o computador da nuvem é reiniciado e perde o que não está no repositório.
+
+- `transcrever_pk.py`: transcrição com tempo por palavra (Parakeet TDT v3, sherpa-onnx; o modelo baixa de github.com/k2-fsa/sherpa-onnx/releases, asr-models).
+- `reel_3011/montar.py`: corte por tempo, pausas, 1,2x, legenda ASS, manchete, placas e capa do reel de 30/11. Fontes: Montserrat estática gerada da variável do sistema com fontTools.
