@@ -16,7 +16,17 @@ Cópia de todos os vídeos finais e das legendas. Atualizado em 25/11/2026.
 | Variação 11 - 5 situações 10s (24-11) | em espera (depois da leitura do Casa A×B) |
 | Variações 1 a 9 e Dúvidas 1 a 4 (24-11) | em espera: são da gravação do CPF, só depois que o reel esfriar |
 
-Legendas na pasta `legendas/`.
+| Teste K - dúvida BPC suspenso 18s (26-11) | pronto e hospedado, aguardando ok (30/11) |
+| Teste M - dúvida INSS CRAS SUS 25s (26-11) | pronto e hospedado, aguardando ok (30/11) |
+| Teste N - dúvida postinho 26s (26-11) | pronto e hospedado, aguardando ok (30/11) |
+| Tabela - Quem entra na conta, baião (30-11) | pronto, aguardando ok (o baião foi refeito; o Nygard precisa ouvir) |
+| Tabela - BPC de dezembro que dia cai, trilha 124 (30-11) | pronto, aguardando ok |
+| Tabela - Precisa ou não precisa, baião (30-11) | pronto, aguardando ok (baião refeito) |
+| Prazo CadUnico - variação A 36s (30-11) | pronto, aguardando ok |
+| Prazo CadUnico - variação B 17s (30-11) | pronto, aguardando ok |
+| Prazo CadUnico - variação C placa 9s (30-11) | pronto, aguardando ok |
+
+Legendas na pasta `legendas/` (as dos testes de 30/11 em `legendas/testes_3011/`).
 
 ## Reels normais
 
@@ -30,4 +40,8 @@ Legendas na pasta `legendas/`.
 Pasta `ferramentas/`: os scripts que montam os vídeos, guardados aqui porque o computador da nuvem é reiniciado e perde o que não está no repositório.
 
 - `transcrever_pk.py`: transcrição com tempo por palavra (Parakeet TDT v3, sherpa-onnx; o modelo baixa de github.com/k2-fsa/sherpa-onnx/releases, asr-models).
+- `tabelas_3011/tabela.py`: reel de tabela de 9 s sem fala (rosto no círculo, fundo desfocado, título, linhas com veredito, faixa de siga). Modelos: `vf` (linha + veredito), `cal` (calendário em duas colunas) e `ab` (antes x agora). Trilhas na mesma pasta: `baiao_9s.wav` (refeito) e `trilha_b_9s.wav` (a de 124 bpm, original).
+- `musica_baiao.py`: o baião de 116 bpm refeito em 30/11 a partir da análise do reel de 14/11 (o arquivo original se perdeu).
+- `reel_3011/variar.py`: variações do reel de 30/11 com trechos fora de ordem (A 36 s, B 17 s).
+- `checagem/checagem.py` e `checagem/checar.py`: a checagem da casa e o script que roda oab.py, checagem e detectar.py numa lista de textos.
 - `reel_3011/montar.py`: corte por tempo, pausas, 1,2x, legenda ASS, manchete, placas e capa do reel de 30/11. Fontes: Montserrat estática gerada da variável do sistema com fontTools.
