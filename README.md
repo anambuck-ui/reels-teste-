@@ -49,9 +49,10 @@ Pasta `ferramentas/`: os scripts que montam os vídeos, guardados aqui porque o 
 ## 02/12/2026
 | Vídeo | Situação |
 | --- | --- |
-| BPC - prazo de análise 90 dias em 2027 (reel normal) | pronto, aguardando ok para 02/12 16h; cortado o trecho dos atrasados (sem fonte) e o "corre" |
-| A idade chegou (reel normal) | pronto, aguardando ok |
+| BPC - prazo de análise 90 dias em 2027 (reel normal) | com ok para 02/12 19h30, com a placa final da carta de exigência (30 dias); cortado o trecho dos atrasados (sem fonte) e o "corre" |
+| A idade chegou (reel normal) | postado 02/12 16h; com 1h20: 248 views, 49% não seguidores, tempo médio 4 s; a virada "Mentira!" aos 19 s |
+| A idade chegou - abertura curta 70 s (reel teste, ajuste fino) | pronto, aguardando ok; abre em "Você já tem 65 anos de idade e acha que não tem direito a nenhum benefício do INSS? Mentira!" (virada aos 7,7 s); mesma legenda do reel normal (`legendas/0212/idade_chegou.txt`) |
 | Dezembro chegou - com / sem apresentação (teste da apresentação) | prontos, aguardando ok |
-| Filho casado - V1, V2, V3 (começos diferentes) | prontos, aguardando ok |
+| Filho casado - V1, V2, V3 (começos diferentes) | V3 postado como teste 02/12 13h16: 200 views em 4 h, tempo médio 6 s de 41 (abertura técnica, "núcleo familiar"); V1 e V2 prontos, aguardando ok |
 
 Ferramenta nova: `ferramentas/reel_kit/reel_kit.py` (editor genérico com cfg.py por vídeo; exemplos em `ferramentas/reel_kit/cfg/`).

@@ -14,6 +14,19 @@ VARS = {
                      ('marido.png', ('i', 116, -0.05), ('u', 153, 0.4)), ('salario.png', ('i', 165, -0.05), ('u', 171, 0.3)),
                      ('salve.png', ('i', 172, -0.05), ('u', 179, 0.3)), ('comente.png', ('i', 180, -0.05), ('u', 187, 0.3)),
                      ('simulador.png', ('i', 193, -0.05), 'fim')]},
+    # ajuste fino (02/12, 17h30): a virada "Mentira!" saía aos 19 s e o tempo médio era 4 s.
+    # Abre em "Você já tem 65 anos de idade, e acha que você não tem direito a nenhum benefício do INSS. Mentira!"
+    # (corta "A idade chegou", "está cansada" e "porque você passou a vida inteira... contribuições do INSS";
+    # a manchete continua dizendo "65 anos e nunca contribuiu pro INSS?"). O resto é igual ao 'r'.
+    'curta': {'manter': [(3.16, 6.34, 0), (8.54, 14.47, 0), (24.90, 32.25, 1), (32.28, 44.05, 0), (44.20, 74.95, 1),
+                         (74.95, 79.10, 0), (79.35, 85.40, 1), (85.50, 90.85, 0), (90.95, 101.20, 1)],
+              'corrige': {3: 'Você', 23: 'INSS?', 24: ''},
+              'saida': 'idade_chegou_abertura_curta.mp4',
+              'placas': [('manchete.png', 0.0, ('i', 46, -0.1)), ('mentira.png', ('i', 46, -0.05), ('u', 46, 0.35)),
+                         ('siga.png', ('i', 71, -0.05), ('u', 94, 0.3)),
+                         ('marido.png', ('i', 116, -0.05), ('u', 153, 0.4)), ('salario.png', ('i', 165, -0.05), ('u', 171, 0.3)),
+                         ('salve.png', ('i', 172, -0.05), ('u', 179, 0.3)), ('comente.png', ('i', 180, -0.05), ('u', 187, 0.3)),
+                         ('simulador.png', ('i', 193, -0.05), 'fim')]},
 }
 
 
