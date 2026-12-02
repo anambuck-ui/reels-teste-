@@ -50,8 +50,9 @@ Pasta `ferramentas/`: os scripts que montam os vídeos, guardados aqui porque o 
 | Vídeo | Situação |
 | --- | --- |
 | BPC - prazo de análise 90 dias em 2027 (reel normal) | com ok para 02/12 19h30, com a placa final da carta de exigência (30 dias); cortado o trecho dos atrasados (sem fonte) e o "corre" |
-| A idade chegou (reel normal) | postado 02/12 16h; com 1h20: 248 views, 49% não seguidores, tempo médio 4 s; a virada "Mentira!" aos 19 s |
-| A idade chegou - abertura curta 70 s (reel teste, ajuste fino) | pronto, aguardando ok; abre em "Você já tem 65 anos de idade e acha que não tem direito a nenhum benefício do INSS? Mentira!" (virada aos 7,7 s); mesma legenda do reel normal (`legendas/0212/idade_chegou.txt`) |
+| A idade chegou (reel normal) | postado 02/12 16h e arquivado pelo Nygard às 17h57: repetia 3 vezes "Se esse assunto te interessa" no fim e o gancho estava fraco (com 1h20: 248 views, 49% não seguidores, tempo médio 4 s; a virada "Mentira!" aos 19 s) |
+| A idade chegou v3 (reel normal, repostado) | postado 02/12 18h07 no lugar do arquivado: abre em "Você já tem 65 anos de idade e acha que não tem direito a nenhum benefício do INSS? Mentira!" (virada aos 7,7 s), placa "Pode receber 1 salário mínimo por mês" logo depois, e o fim com um "Se esse assunto te interessa" só; 65 s; mesma legenda |
+| A idade chegou - abertura curta 70 s (reel teste, ajuste fino) | não postado: a abertura virou o v3 (reel normal); abre em "Você já tem 65 anos de idade e acha que não tem direito a nenhum benefício do INSS? Mentira!" (virada aos 7,7 s); mesma legenda do reel normal (`legendas/0212/idade_chegou.txt`) |
 | Dezembro chegou - com / sem apresentação (teste da apresentação) | prontos, aguardando ok |
 | Filho casado - V1, V2, V3 (começos diferentes) | V3 postado como teste 02/12 13h16: 200 views em 4 h, tempo médio 6 s de 41 (abertura técnica, "núcleo familiar"); V1 e V2 prontos, aguardando ok |
 

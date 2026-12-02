@@ -5,6 +5,12 @@ DESTAQUE = {6, 7, 31, 33, 43, 46, 57, 59, 102, 103, 120, 123, 141, 142, 143, 150
 MAPA = {'ISS,': 'INSS,', 'ISS.': 'INSS.', 'previdencialista.': 'previdenciarista.', 'Bio': 'bio'}
 CORRIGE_IDX = {104: 'se'}
 
+# fim sem a repetição: "Um salário mínimo por mês do INSS. Se esse assunto te interessa, salva esse vídeo!
+# Deixa nos comentários. Vai lá no link da bio que tem um simuladorzinho..." (corta o 2º e o 3º "Se esse assunto te interessa")
+FIM_V2 = [(74.95, 79.10, 0), (79.35, 85.40, 1), (88.64, 90.85, 0), (93.48, 101.20, 1)]
+PLACAS_FIM_V2 = [('salario.png', ('i', 165, -0.05), ('u', 171, 0.3)), ('salve.png', ('i', 172, -0.05), ('i', 185, -0.1)),
+                 ('comente.png', ('i', 185, -0.05), ('i', 193, -0.1)), ('simulador.png', ('i', 193, -0.05), 'fim')]
+
 VARS = {
     'r': {'manter': [(1.10, 24.30, 0), (24.95, 32.25, 1), (32.28, 44.05, 0), (44.20, 74.95, 1), (74.95, 79.10, 0),
                      (79.35, 85.40, 1), (85.50, 90.85, 0), (90.95, 101.20, 1)],
@@ -18,15 +24,31 @@ VARS = {
     # Abre em "Você já tem 65 anos de idade, e acha que você não tem direito a nenhum benefício do INSS. Mentira!"
     # (corta "A idade chegou", "está cansada" e "porque você passou a vida inteira... contribuições do INSS";
     # a manchete continua dizendo "65 anos e nunca contribuiu pro INSS?"). O resto é igual ao 'r'.
-    'curta': {'manter': [(3.16, 6.34, 0), (8.54, 14.47, 0), (24.90, 32.25, 1), (32.28, 44.05, 0), (44.20, 74.95, 1),
-                         (74.95, 79.10, 0), (79.35, 85.40, 1), (85.50, 90.85, 0), (90.95, 101.20, 1)],
-              'corrige': {3: 'Você', 23: 'INSS?', 24: ''},
+    'curta': {'manter': [(3.16, 6.34, 0), (8.54, 14.47, 0), (24.90, 32.25, 1), (32.28, 44.05, 0), (44.20, 74.95, 1)] + FIM_V2,
+              'corrige': {3: 'Você', 23: 'INSS?', 24: '', 185: 'Deixa', 193: 'Vai'},
               'saida': 'idade_chegou_abertura_curta.mp4',
               'placas': [('manchete.png', 0.0, ('i', 46, -0.1)), ('mentira.png', ('i', 46, -0.05), ('u', 46, 0.35)),
                          ('siga.png', ('i', 71, -0.05), ('u', 94, 0.3)),
-                         ('marido.png', ('i', 116, -0.05), ('u', 153, 0.4)), ('salario.png', ('i', 165, -0.05), ('u', 171, 0.3)),
-                         ('salve.png', ('i', 172, -0.05), ('u', 179, 0.3)), ('comente.png', ('i', 180, -0.05), ('u', 187, 0.3)),
-                         ('simulador.png', ('i', 193, -0.05), 'fim')]},
+                         ('marido.png', ('i', 116, -0.05), ('u', 153, 0.4))] + PLACAS_FIM_V2},
+    # 02/12, 17h53: o Nygard pediu pra tirar a repetição do "Se esse assunto te interessa" (eram 3 seguidos no fim).
+    # Fica só o primeiro: "Se esse assunto te interessa, salva esse vídeo! Deixa nos comentários. Vai lá no link da bio..."
+    # Este é o reel normal que substitui o 'r' postado às 16h (o 'r' fica como registro).
+    'r2': {'manter': [(1.10, 24.30, 0), (24.95, 32.25, 1), (32.28, 44.05, 0), (44.20, 74.95, 1)] + FIM_V2,
+           'corrige': {185: 'Deixa', 193: 'Vai'},
+           'saida': 'idade_chegou_v2.mp4',
+           'placas': [('manchete.png', 0.0, ('u', 23, 0.3)), ('mentira.png', ('i', 46, -0.05), ('u', 46, 0.35)),
+                      ('siga.png', ('i', 71, -0.05), ('u', 94, 0.3)),
+                      ('marido.png', ('i', 116, -0.05), ('u', 153, 0.4))] + PLACAS_FIM_V2},
+    # 02/12, 17h57: o Nygard arquivou o 'r' e pediu o certo com gancho mais forte. É o 'curta' (abre na pergunta,
+    # "Mentira!" aos 7,7 s) com o fim sem repetição e a placa "PODE RECEBER 1 SALÁRIO MÍNIMO POR MÊS" logo depois
+    # do "Mentira!", enquanto ela diz "você poderá ter direito de receber um benefício, sim".
+    'r3': {'manter': [(3.16, 6.34, 0), (8.54, 14.47, 0), (24.90, 32.25, 1), (32.28, 44.05, 0), (44.20, 74.95, 1)] + FIM_V2,
+           'corrige': {3: 'Você', 23: 'INSS?', 24: '', 185: 'Deixa', 193: 'Vai'},
+           'saida': 'idade_chegou_v3.mp4',
+           'placas': [('manchete.png', 0.0, ('i', 46, -0.1)), ('mentira.png', ('i', 46, -0.05), ('u', 46, 0.35)),
+                      ('salario.png', ('i', 53, -0.05), ('u', 60, 0.3)),
+                      ('siga.png', ('i', 71, -0.05), ('u', 94, 0.3)),
+                      ('marido.png', ('i', 116, -0.05), ('u', 153, 0.4))] + PLACAS_FIM_V2},
 }
 
 
