@@ -45,3 +45,13 @@ Pasta `ferramentas/`: os scripts que montam os vídeos, guardados aqui porque o 
 - `reel_3011/variar.py`: variações do reel de 30/11 com trechos fora de ordem (A 36 s, B 17 s).
 - `checagem/checagem.py` e `checagem/checar.py`: a checagem da casa e o script que roda oab.py, checagem e detectar.py numa lista de textos.
 - `reel_3011/montar.py`: corte por tempo, pausas, 1,2x, legenda ASS, manchete, placas e capa do reel de 30/11. Fontes: Montserrat estática gerada da variável do sistema com fontTools.
+
+## 02/12/2026
+| Vídeo | Situação |
+| --- | --- |
+| BPC - prazo de análise 90 dias em 2027 (reel normal) | pronto, aguardando ok para 02/12 16h; cortado o trecho dos atrasados (sem fonte) e o "corre" |
+| A idade chegou (reel normal) | pronto, aguardando ok |
+| Dezembro chegou - com / sem apresentação (teste da apresentação) | prontos, aguardando ok |
+| Filho casado - V1, V2, V3 (começos diferentes) | prontos, aguardando ok |
+
+Ferramenta nova: `ferramentas/reel_kit/reel_kit.py` (editor genérico com cfg.py por vídeo; exemplos em `ferramentas/reel_kit/cfg/`).
