@@ -62,6 +62,33 @@ VARS = {
                       ('salario.png', ('i', 53, -0.05), ('u', 60, 0.3)),
                       ('siga.png', ('i', 71, -0.05), ('u', 94, 0.3)),
                       ('marido.png', ('i', 116, -0.05), ('u', 153, 0.4))] + PLACAS_FIM_V2},
+    # 03/12 9h34: teste A x B da chamada do simulador (pedido do Nygard). Mesmo gancho e mesma fala nos dois; só muda
+    # onde entra "Vai lá no link da bio, que tem um simuladorzinho...". Nos dois sai o "vai lá no link da bio e" do
+    # pedido pra seguir (37.57 / 39.60), pra não repetir "link da bio" e não mandar a pessoa ao simulador pra seguir.
+    # O fim fica "Deixa nos comentários, se esse assunto te interessa, salva esse vídeo!" nos dois.
+    'sim_inicio': {'manter': [(3.16, 6.34, 0), (8.54, 14.45, 0), (24.90, 32.337, 1), (93.48, 101.20, 0),
+                              (32.337, 37.57, 1), (39.60, 44.237, 0), (44.237, 74.95, 1), (74.95, 79.10, 0),
+                              (88.715, 91.05, 1), (79.35, 85.40, 0)],
+                   'corrige': {3: 'Você', 23: 'INSS?', 24: '', 172: 'se', 185: 'Deixa', 187: 'comentários,', 188: '', 193: 'Vai'},
+                   'tempos': {185: (88.74, 88.98), 61: (32.40, 32.50)},  # o "Meu" fica com o trecho da apresentação
+                   'saida': 'teste_simulador_no_inicio.mp4',
+                   'placas': [('manchete.png', 0.0, ('i', 46, -0.1)), ('mentira.png', ('i', 46, -0.05), ('u', 46, 0.35)),
+                              ('salario.png', ('i', 53, -0.05), ('i', 193, -0.1)),
+                              ('simulador.png', ('i', 193, -0.05), ('u', 208, 0.3)),
+                              ('siga.png', ('i', 71, -0.05), ('u', 94, 0.3)),
+                              ('marido.png', ('i', 116, -0.05), ('u', 153, 0.4)), ('salario.png', ('i', 165, -0.05), ('u', 171, 0.3)),
+                              ('comente.png', ('i', 185, -0.05), ('i', 172, -0.1)), ('salve.png', ('i', 172, -0.05), 'fim')]},
+    'sim_fim': {'manter': [(3.16, 6.34, 0), (8.54, 14.45, 0), (24.90, 32.337, 1), (32.337, 37.57, 0), (39.60, 44.237, 1),
+                           (44.237, 74.95, 0), (74.95, 79.10, 1), (88.715, 91.05, 0), (79.35, 85.40, 1), (93.48, 101.20, 0)],
+                'corrige': {3: 'Você', 23: 'INSS?', 24: '', 172: 'se', 185: 'Deixa', 187: 'comentários,', 188: '', 193: 'Vai'},
+                'tempos': {185: (88.74, 88.98)},
+                'saida': 'teste_simulador_no_fim.mp4',
+                'placas': [('manchete.png', 0.0, ('i', 46, -0.1)), ('mentira.png', ('i', 46, -0.05), ('u', 46, 0.35)),
+                           ('salario.png', ('i', 53, -0.05), ('u', 60, 0.3)),
+                           ('siga.png', ('i', 71, -0.05), ('u', 94, 0.3)),
+                           ('marido.png', ('i', 116, -0.05), ('u', 153, 0.4)), ('salario.png', ('i', 165, -0.05), ('u', 171, 0.3)),
+                           ('comente.png', ('i', 185, -0.05), ('i', 172, -0.1)), ('salve.png', ('i', 172, -0.05), ('u', 179, 0.3)),
+                           ('simulador.png', ('i', 193, -0.05), 'fim')]},
 }
 
 

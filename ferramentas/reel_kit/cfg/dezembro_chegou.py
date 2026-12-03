@@ -17,6 +17,11 @@ PLACAS = [('manchete.png', 0.0, ('u', 27, 0.4)), ('siga.png', 1.4, 8.0),
 VARS = {
     'com': {'manter': GANCHO + [APRESENTA, CONSELHO, SIMULADOR], 'placas': PLACAS, 'saida': 'dezembro_com_apresentacao.mp4'},
     'sem': {'manter': GANCHO + [(29.04, 49.70, 1), (58.25, 82.45, 0)], 'placas': PLACAS, 'saida': 'dezembro_sem_apresentacao.mp4'},
+    # 03/12 9h34: teste A x B da chamada do simulador. A fala do simulador ("Lá no link da bio tem um simuladorzinho...
+    # Lá tem toda a orientação.", 58.25-75.13) vem logo depois do gancho; o pedido de comentário (75.13-82.45) fica no fim.
+    # O par dele é o 'sem' (simulador no fim).
+    'sim_inicio': {'manter': GANCHO + [(58.25, 75.13, 1), (29.04, 49.70, 0), (75.13, 82.45, 1)], 'placas': PLACAS,
+                   'saida': 'dezembro_simulador_no_inicio.mp4'},
 }
 
 

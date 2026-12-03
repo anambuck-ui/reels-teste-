@@ -60,3 +60,12 @@ Ferramenta nova: `ferramentas/reel_kit/reel_kit.py` (editor genérico com cfg.py
 
 ### 02/12, 21h30: revisão dos cortes (pedido do Nygard: "cortou algumas palavras no meio de algumas frases")
 Os cortes marcados à mão seguiam o tempo da transcrição, que erra até 0,2 s, e alguns caíram dentro da fala. Todos os 7 vídeos do dia foram refeitos com os cortes no silêncio medido no áudio (ferramentas/auditoria/auditar_cortes.py confere o volume em cada emenda) e transcritos inteiros depois. Nas trocas de zoom sem corte, o reel_kit não faz mais fade (o volume afundava no meio da palavra). Os corrigidos estão em `corrigidos_0212/`; os que foram ao ar com os cortes ruins: Prazo 90 dias (IG, TikTok e Facebook, 19h31), A idade chegou v3 (IG, 18h07) e Filho casado V3 (teste, 13h16).
+
+## 03/12/2026
+### Teste A x B da chamada do simulador (pedido do Nygard, 9h34: "a chamada do simulador no começo e no final pra ver o que muda")
+Dois pares, cada par com o mesmo gancho e a mesma fala; só muda onde entra a fala do simulador (logo depois do gancho ou no fim). Em `reels_teste/teste_simulador_0312/`.
+| Par | Começo | Fim |
+| --- | --- | --- |
+| A idade chegou (base: corrigido de 02/12) | simulador aos 14 s | simulador aos 57 s |
+| Dezembro chegou, sem apresentação | simulador aos 18 s | simulador aos 40 s (é o "sem" corrigido) |
+No A idade chegou, os dois saem sem o "vai lá no link da bio e" do pedido pra seguir (ficou "se você ainda não me segue, começa a me seguir"), pra não repetir "link da bio" nem mandar a pessoa ao simulador pra seguir. Situação: prontos, aguardando o ok pra postar como reels teste.
