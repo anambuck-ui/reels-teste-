@@ -17,8 +17,10 @@ def q(t):
     return round(t * FPS) / FPS
 
 
-def plano(trab, manter):
+def plano(trab, manter, tempos=None):
     P = json.load(open(f'{trab}/pk.json'))['palavras']
+    for k, (ti, tu) in (tempos or {}).items():
+        P[k] = dict(P[k], i=ti, u=tu)
     sil = json.load(open(f'{trab}/sil.json'))['sil']
     js = []
     for a, b in sil:
@@ -82,7 +84,9 @@ def main():
     silencios(M.SRC, trab)
     cfg = C['VARS'][nome]
     M.CORRIGE.update(cfg.get('corrige', {}))
-    segs, total, palavras = plano(trab, cfg['manter'])
+    tempos = dict(C.get('TEMPOS', {}))
+    tempos.update(cfg.get('tempos', {}))
+    segs, total, palavras = plano(trab, cfg['manter'], tempos)
     print('segmentos', len(segs), 'duração final', round(total, 2))
     print(' '.join(w['p'] for w in palavras))
     ass = f'{trab}/legenda_{nome}.ass'
@@ -109,7 +113,15 @@ def main():
     if len(sys.argv) > 3 and sys.argv[3] == 'so_plano':
         return
 
-    fa = ''.join(f'[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:st=0:d=0.008,afade=t=out:st={max(0, b - a - 0.02):.3f}:d=0.02[a{i}];' for i, (a, b, z) in enumerate(segs))
+    # emenda contínua (troca de zoom sem tirar áudio): sem fade, senão o volume afunda no meio da fala
+    fa = ''
+    for i, (a, b, z) in enumerate(segs):
+        cola_antes = i > 0 and abs(a - segs[i - 1][1]) < 1e-3
+        cola_depois = i < len(segs) - 1 and abs(segs[i + 1][0] - b) < 1e-3
+        fa += f'[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS'
+        fa += '' if cola_antes else ',afade=t=in:st=0:d=0.008'
+        fa += '' if cola_depois else f',afade=t=out:st={max(0, b - a - 0.02):.3f}:d=0.02'
+        fa += f'[a{i}];'
     fa += ''.join(f'[a{i}]' for i in range(len(segs))) + f'concat=n={len(segs)}:v=0:a=1,highpass=f=70,atempo={VEL}[a]'
     pre, voz = f'{trab}/voz_pre_{nome}.wav', f'{trab}/voz_{nome}.wav'
     subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', M.SRC, '-filter_complex', fa, '-map', '[a]', '-ar', '48000', '-c:a', 'pcm_s16le', pre], check=True)

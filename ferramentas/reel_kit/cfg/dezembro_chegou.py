@@ -2,11 +2,12 @@
 e o fecho "não deixa entrar 2027 sem você conseguir esse benefício" (cara de promessa)."""
 SRC = '/mnt/user-data/uploads/20261201_114452.mp4'
 DESTAQUE = {0, 6, 22, 27, 28, 29, 36, 37, 61, 63, 66, 127, 162}
+CORRIGE_IDX = {97: ''}  # o "Se" que começa a frase cortada
 MAPA = {'Desenho': 'Dezembro', 'previdencialista.': 'previdenciarista.', 'Loas': 'LOAS', 'Link': 'link', 'Bio': 'bio'}
 
-GANCHO = [(0.80, 3.40, 0, False), (3.40, 24.40, 0)]
-APRESENTA = (24.50, 28.95, 1)
-CONSELHO = (29.00, 49.55, 0)
+GANCHO = [(0.80, 3.183, 0, False), (3.183, 24.42, 0)]
+APRESENTA = (24.57, 29.00, 1)
+CONSELHO = (29.00, 49.70, 0)
 SIMULADOR = (58.25, 82.45, 1)
 
 PLACAS = [('manchete.png', 0.0, ('u', 27, 0.4)), ('siga.png', 1.4, 8.0),
@@ -15,7 +16,7 @@ PLACAS = [('manchete.png', 0.0, ('u', 27, 0.4)), ('siga.png', 1.4, 8.0),
           ('comente.png', ('i', 160, -0.05), 'fim')]
 VARS = {
     'com': {'manter': GANCHO + [APRESENTA, CONSELHO, SIMULADOR], 'placas': PLACAS, 'saida': 'dezembro_com_apresentacao.mp4'},
-    'sem': {'manter': GANCHO + [(29.00, 49.55, 1), (58.25, 82.45, 0)], 'placas': PLACAS, 'saida': 'dezembro_sem_apresentacao.mp4'},
+    'sem': {'manter': GANCHO + [(29.04, 49.70, 1), (58.25, 82.45, 0)], 'placas': PLACAS, 'saida': 'dezembro_sem_apresentacao.mp4'},
 }
 
 

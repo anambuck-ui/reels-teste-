@@ -57,3 +57,6 @@ Pasta `ferramentas/`: os scripts que montam os vídeos, guardados aqui porque o 
 | Filho casado - V1, V2, V3 (começos diferentes) | V3 postado como teste 02/12 13h16: 200 views em 4 h, tempo médio 6 s de 41 (abertura técnica, "núcleo familiar"); V1 e V2 prontos, aguardando ok |
 
 Ferramenta nova: `ferramentas/reel_kit/reel_kit.py` (editor genérico com cfg.py por vídeo; exemplos em `ferramentas/reel_kit/cfg/`).
+
+### 02/12, 21h30: revisão dos cortes (pedido do Nygard: "cortou algumas palavras no meio de algumas frases")
+Os cortes marcados à mão seguiam o tempo da transcrição, que erra até 0,2 s, e alguns caíram dentro da fala. Todos os 7 vídeos do dia foram refeitos com os cortes no silêncio medido no áudio (ferramentas/auditoria/auditar_cortes.py confere o volume em cada emenda) e transcritos inteiros depois. Nas trocas de zoom sem corte, o reel_kit não faz mais fade (o volume afundava no meio da palavra). Os corrigidos estão em `corrigidos_0212/`; os que foram ao ar com os cortes ruins: Prazo 90 dias (IG, TikTok e Facebook, 19h31), A idade chegou v3 (IG, 18h07) e Filho casado V3 (teste, 13h16).

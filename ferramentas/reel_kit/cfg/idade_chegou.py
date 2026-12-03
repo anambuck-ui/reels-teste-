@@ -49,6 +49,19 @@ VARS = {
                       ('salario.png', ('i', 53, -0.05), ('u', 60, 0.3)),
                       ('siga.png', ('i', 71, -0.05), ('u', 94, 0.3)),
                       ('marido.png', ('i', 116, -0.05), ('u', 153, 0.4))] + PLACAS_FIM_V2},
+    # 02/12 21h30: r3 com os cortes revistos no volume do áudio. Antes: o fim do "sim." e do "atualizado." perdia
+    # um pedacinho na troca de zoom, o "deixa" começava com a sobra do "interessa" e o "comentários" terminava com o
+    # "S" do "Se" seguinte. Agora: trocas de zoom contínuas nas pausas (32.337 e 44.237), "deixa" a partir do
+    # fechamento do "d" (88.715) e o fim antes do "Se" (91.05).
+    'r4': {'manter': [(3.16, 6.34, 0), (8.54, 14.45, 0), (24.90, 32.337, 1), (32.337, 44.237, 0), (44.237, 74.95, 1),
+                      (74.95, 79.10, 0), (79.35, 85.40, 1), (88.715, 91.05, 0), (93.48, 101.20, 1)],
+           'corrige': {3: 'Você', 23: 'INSS?', 24: '', 185: 'Deixa', 188: '', 193: 'Vai'},
+           'tempos': {185: (88.74, 88.98)},
+           'saida': 'idade_chegou_v4.mp4',
+           'placas': [('manchete.png', 0.0, ('i', 46, -0.1)), ('mentira.png', ('i', 46, -0.05), ('u', 46, 0.35)),
+                      ('salario.png', ('i', 53, -0.05), ('u', 60, 0.3)),
+                      ('siga.png', ('i', 71, -0.05), ('u', 94, 0.3)),
+                      ('marido.png', ('i', 116, -0.05), ('u', 153, 0.4))] + PLACAS_FIM_V2},
 }
 
 

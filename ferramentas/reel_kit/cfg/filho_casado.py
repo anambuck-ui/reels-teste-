@@ -4,17 +4,17 @@ e o fecho "verificar se sua mãe tem direito"."""
 SRC = '/mnt/user-data/uploads/20261201_113619.mp4'
 DESTAQUE = {11, 15, 27, 28, 30, 82, 94, 103, 104, 105, 133, 134, 137, 141, 142, 174, 189}
 MAPA = {'Loas.': 'LOAS.', 'percata': 'per capita.'}
-CORRIGE_IDX = {112: 'O', 134: 'solteiros.', 135: 'Você', 137: 'casado,', 167: 'Você'}
+CORRIGE_IDX = {112: 'O', 134: 'solteiros.', 135: 'Você', 137: 'casado,', 167: 'Você', 190: ''}
 
-SITU = (0.85, 13.10, 0)
-NAO = (13.25, 16.80, 1)
-APRES_CTA = (16.82, 30.70, 0)
-CTA_SO = (21.30, 30.70, 0)
-EXPL1 = (30.90, 50.45, 1)
-RENDA = (44.15, 50.45, 0)
-EXPL2 = (51.40, 62.30, 0)
-CASADO = [(62.75, 64.95, 1), (68.20, 72.00, 1)]
-COMENT = (82.10, 92.05, 0)
+SITU = (0.56, 13.10, 0)  # antes 0.85: comia o "S" do "Sua"
+NAO = (13.13, 16.893, 1)
+APRES_CTA = (16.893, 30.70, 0)
+CTA_SO = (21.18, 30.70, 0)
+EXPL1 = (30.90, 50.37, 1)
+RENDA = (44.15, 50.37, 0)
+EXPL2 = (51.20, 62.38, 0)
+CASADO = [(62.70, 65.23, 1), (68.20, 72.19, 1)]  # antes 64.95: cortava no meio da fala
+COMENT = (82.12, 92.14, 0)  # antes 82.10: sobrava o fim do "ou"
 
 FIM = [('comente.png', ('i', 168, -0.05), ('u', 179, 0.2)), ('simulador.png', ('i', 183, -0.1), 'fim')]
 VARS = {
