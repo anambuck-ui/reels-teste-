@@ -32,6 +32,14 @@ VARS = {
            'corrige': {101: 'A'},
            'placas': [('manchete3.png', 0.0, ('u', 111, 0.4)), ('siga.png', 0.8, ('u', 111, 0.4)),
                       ('quem.png', ('i', 112, -0.05), ('i', 135, -0.15)), ('casado.png', ('i', 135, -0.05), ('u', 147, 0.4))] + FIM},
+    # 03/12 20h30: V2 pra reel normal. Sai o "Se sua mãe é maior de 65 anos de idade e ela mora com você e você é
+    # casado ou vive em uma união estável" (a regra da casa é "65 anos ou mais"): fica "Olha só, a sua renda não compõe
+    # o núcleo familiar da sua mãe". Legenda: sem o "Meu" solto e com "E se você ainda não me segue".
+    'v2b': {'manter': CASADO + [SITU, NAO, CTA_SO, (30.90, 31.83, 1), (44.15, 50.37, 0), (51.20, 62.38, 1), COMENT],
+            'saida': 'casado_v2b.mp4',
+            'corrige': {0: 'Sua', 37: '', 47: 'E', 48: 'se'},
+            'placas': [('manchete2.png', 0.0, ('u', 147, 0.4)), ('siga.png', ('i', 47, -0.05), ('u', 73, 0.3)),
+                       ('quem.png', ('i', 112, -0.05), ('u', 134, 0.3))] + FIM},
 }
 
 
