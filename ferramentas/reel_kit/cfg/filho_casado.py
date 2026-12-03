@@ -37,7 +37,7 @@ VARS = {
     # o núcleo familiar da sua mãe". Legenda: sem o "Meu" solto e com "E se você ainda não me segue".
     'v2b': {'manter': CASADO + [SITU, NAO, CTA_SO, (30.90, 31.83, 1), (44.15, 50.37, 0), (51.20, 62.38, 1), COMENT],
             'saida': 'casado_v2b.mp4',
-            'corrige': {0: 'Sua', 37: '', 47: 'E', 48: 'se'},
+            'corrige': {0: 'Sua', 15: 'renda,', 37: '', 47: 'E', 48: 'se', 64: 'seguir', 65: 'para', 135: 'Você,'},
             'placas': [('manchete2.png', 0.0, ('u', 147, 0.4)), ('siga.png', ('i', 47, -0.05), ('u', 73, 0.3)),
                        ('quem.png', ('i', 112, -0.05), ('u', 134, 0.3))] + FIM},
 }
