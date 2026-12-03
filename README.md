@@ -68,4 +68,4 @@ Dois pares, cada par com o mesmo gancho e a mesma fala; só muda onde entra a fa
 | --- | --- | --- |
 | A idade chegou (base: corrigido de 02/12) | simulador aos 14 s | simulador aos 57 s |
 | Dezembro chegou, sem apresentação | simulador aos 18 s | simulador aos 40 s (é o "sem" corrigido) |
-No A idade chegou, os dois saem sem o "vai lá no link da bio e" do pedido pra seguir (ficou "se você ainda não me segue, começa a me seguir"), pra não repetir "link da bio" nem mandar a pessoa ao simulador pra seguir. Situação: prontos, aguardando o ok pra postar como reels teste.
+No A idade chegou, os dois saem sem o "vai lá no link da bio e" do pedido pra seguir (ficou "se você ainda não me segue, começa a me seguir"), pra não repetir "link da bio" nem mandar a pessoa ao simulador pra seguir. Situação: o par do A idade chegou foi postado como reel teste em 03/12 às 9h52, as duas versões juntas (começo: media id 17886504903535230; fim: media id 17980617972175055); leituras às 11h55 e em 04/12 às 9h55. O par do Dezembro aguarda o ok.
