@@ -16,15 +16,15 @@ Cópia de todos os vídeos finais e das legendas. Atualizado em 25/11/2026.
 | Variação 11 - 5 situações 10s (24-11) | em espera (depois da leitura do Casa A×B) |
 | Variações 1 a 9 e Dúvidas 1 a 4 (24-11) | em espera: são da gravação do CPF, só depois que o reel esfriar |
 
-| Teste K - dúvida BPC suspenso 18s (26-11) | pronto e hospedado, aguardando ok (30/11) |
-| Teste M - dúvida INSS CRAS SUS 25s (26-11) | pronto e hospedado, aguardando ok (30/11) |
-| Teste N - dúvida postinho 26s (26-11) | pronto e hospedado, aguardando ok (30/11) |
-| Tabela - Quem entra na conta, baião (30-11) | pronto, aguardando ok (o baião foi refeito; o Nygard precisa ouvir) |
-| Tabela - BPC de dezembro que dia cai, trilha 124 (30-11) | pronto, aguardando ok |
-| Tabela - Precisa ou não precisa, baião (30-11) | pronto, aguardando ok (baião refeito) |
-| Prazo CadUnico - variação A 36s (30-11) | pronto, aguardando ok |
-| Prazo CadUnico - variação B 17s (30-11) | pronto, aguardando ok |
-| Prazo CadUnico - variação C placa 9s (30-11) | pronto, aguardando ok |
+| Teste K - dúvida BPC suspenso 18s (26-11) | postado como teste em 30/11 19h41 (DgYf_JIz_my) |
+| Teste M - dúvida INSS CRAS SUS 25s (26-11) | postado como teste em 01/12 19h01 (DgbASkAyghp) |
+| Teste N - dúvida postinho 26s (26-11) | postado como teste em 01/12 12h31 (DgaTovZwHHz; 23,5 mil em 04/12) |
+| Tabela - Quem entra na conta, baião (30-11) | postado como teste em 01/12 8h21 (DgZ2-xnMZRB) |
+| Tabela - BPC de dezembro que dia cai, trilha 124 (30-11) | postado como teste em 30/11 20h30 (DgYlsqLMBAw; 26,7 mil em 04/12) |
+| Tabela - Precisa ou não precisa, baião (30-11) | postado como teste em 01/12 15h01 (Dgak2CfBDcN) |
+| Prazo CadUnico - variação A 36s (30-11) | postada como teste: as três saíram entre 30/11 21h16 e 01/12 10h01 (DgYq9C4BWrx, DgZzIydMPF2 e DgaCePiKDVt) |
+| Prazo CadUnico - variação B 17s (30-11) | postada como teste: as três saíram entre 30/11 21h16 e 01/12 10h01 (DgYq9C4BWrx, DgZzIydMPF2 e DgaCePiKDVt) |
+| Prazo CadUnico - variação C placa 9s (30-11) | postada como teste: as três saíram entre 30/11 21h16 e 01/12 10h01 (DgYq9C4BWrx, DgZzIydMPF2 e DgaCePiKDVt) |
 
 Legendas na pasta `legendas/` (as dos testes de 30/11 em `legendas/testes_3011/`).
 
@@ -34,6 +34,7 @@ Legendas na pasta `legendas/` (as dos testes de 30/11 em `legendas/testes_3011/`
 | --- | --- |
 | BPC - pode comprar carro e casa (26-11) | postado 26/11 16h (IG 18117314744171213, FB e TikTok) |
 | BPC - prazo do CadUnico mudou de novo (30-11) | postado 30/11 16h56 (IG 17908874724353029, DgYNBR8C3uO; TikTok 16h58; FB 17h03) |
+| BPC - várias casas no mesmo quintal (01-12) | postado 01/12 16h03 (Dgaryx9z84c); variação E como teste em 01/12 18h16 (Dga7FSfidOR); variação C pronta, não postada |
 
 ## Ferramentas
 
@@ -73,3 +74,18 @@ No A idade chegou, os dois saem sem o "vai lá no link da bio e" do pedido pra s
 Pedido do Nygard: "precisamos postar um vídeo bom, veja algum pronto com nota acima de 80". Nota de gancho (ig-reel/gancho.py) dos prontos: Filho casado V2 77,8 FORTE ("Você, sendo casado, não entra neste cálculo da renda per capita"); BPC dezembro 2 finais 65,2; Tabela precisa 63,2; Tabela dezembro 47,6 (mas foi o melhor teste: 26 mil); Tabela quem entra 47,0; Teste A 44,4; Filho casado V1 40,8; Dezembro chegou 37,8; Teste N 20,3. Nenhum acima de 80. O V2 saiu sem o "Se sua mãe é maior de 65 anos de idade e ela mora com você e você é casado ou vive em uma união estável" (regra da casa: "65 anos ou mais"); 51 s.
 
 Situação: o Filho casado V2 foi postado como reel normal em 03/12 às 20h40 no Instagram (DggVbKMu3-y), às 20h44 no TikTok e logo depois no Facebook, depois da revisão completa (cortes no silêncio, fala inteira transcrita, legenda na tela, placas e legenda do post com oab.py OK, checagem OK e nota humana 80,9).
+
+## 04/12/2026
+### Reels teste e variações (pedido do Nygard, 11h19: "tem reels teste rodando hoje? vc tá fazendo variações de todos os vídeos que estou te mandando?")
+Status conferido no Windsor: nenhum teste tinha subido em 04/12 até 11h19 (o plano do dia esperava o ok). Dos 7 vídeos de 30/11 a 02/12, faltavam variação o Prazo 90 dias e o Alerta da Receita, e o Dezembro chegou estava pronto e parado.
+| Vídeo | Situação |
+| --- | --- |
+| Dezembro chegou - simulador no começo (teste A x B, 1º dia) | postado 04/12 11h35 no Instagram como teste (Dgh7b_LBZ5K, media 18010242173789352) e 11h38 no TikTok; o "fim" sai em 05/12 às 11h30, no mesmo horário |
+| Prazo 90 dias - tabela 9s (variação radical, modelo "ab" da tabela.py) | ok do Nygard às 11h50; sai como teste em 04/12 às 16h30 (Instagram e TikTok) |
+| Prazo 90 dias - curta 26s (variação radical: começa em "O INSS hoje tem um prazo de 45 dias", sem abertura nem apresentação) | ok do Nygard às 11h50; sai como teste em 05/12 às 16h30 |
+| Alerta da Receita Federal (gravação 20261130_104012, 2 min 25 s) | não editado: a fala principal (a Receita cruza a movimentação do banco de quem recebe BPC e avisa o INSS pra suspender) não tem fonte oficial; o relatório do GT do BPC (MDS) só propõe cruzar a renda e diz que falta previsão legal. Espera a norma, se a Dra. Ana tiver |
+
+### Leitura de 24 h do teste A x B do simulador (A idade chegou)
+Instagram: o "começo" travou em 2 views (subiu 1 minuto antes do "fim"); o "fim" fez 687 views, 612 pessoas, tempo médio 12 s, 1 seguidor. TikTok: começo 128 views, 7,0 s, 1,4% até o fim; fim 571 views, 7,8 s, 1,8%, 4 seguidores; nos dois a maioria sai aos 2 s, antes da chamada. No TikTok a posição da chamada não mudou a retenção; no Instagram a resposta fica pro par do Dezembro, postado em dias diferentes no mesmo horário.
+Correção: o 0:04 do topo da tela de estatísticas do Instagram é o relógio do vídeo, não o tempo médio. O tempo médio vem do Windsor (media_reel_avg_watch_time): Prazo 90 dias 29 s, Filho casado V2 16 s, A idade chegou "fim" 12 s.
+

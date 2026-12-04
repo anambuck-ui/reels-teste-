@@ -29,7 +29,7 @@ CONFIGS = {
                    ('\U0001F46B', 'Genro e nora', 'NÃO ENTRA', VERDE),
                    ('\U0001F9D1', 'Irmão solteiro que mora junto', 'ENTRA', VERMELHO),
                    ('\U0001F475', 'Pai e mãe que moram junto', 'ENTRA', VERMELHO)],
-        'musica': 'baiao_9s.wav', 'tomadas': [0, 1, 2, 3]},
+        'musica': 'trilha_b_9s.wav', 'tomadas': [0, 1, 2, 3]},
     'precisa': {
         'modelo': 'vf',
         'titulo': [[('PRECISA OU ', BRANCO), ('NÃO PRECISA', AMARELO)], [('PRO BPC DO IDOSO?', AMARELO)]],
@@ -40,7 +40,7 @@ CONFIGS = {
                    ('\U0001F446', 'Biometria (CIN, título ou CNH)', 'PRECISA', AZUL),
                    ('\U0001FA7A', 'Laudo médico', 'NÃO PRECISA', VERDE),
                    ('\U0001F4B0', 'Renda de até R$ 405,25 por pessoa', 'PRECISA', AZUL)],
-        'musica': 'baiao_9s.wav', 'tomadas': [2, 3, 0, 1]},
+        'musica': 'trilha_b_9s.wav', 'tomadas': [2, 3, 0, 1]},
     'dezembro': {
         'modelo': 'cal',
         'titulo': [[('BPC DE ', BRANCO), ('DEZEMBRO', AMARELO), (':', BRANCO)], [('QUE DIA CAI?', AMARELO)]],
@@ -56,6 +56,14 @@ CONFIGS = {
         'aviso': ('Quem não regularizar o CadÚnico até lá', 'pode ter o BPC negado ou cessado'),
         'fonte': 'Instrução Normativa Conjunta nº 2, de 03/11/2026 (MDS)',
         'musica': 'trilha_b_9s.wav', 'tomadas': [2, 0, 3, 1]},
+    'prazo90': {
+        'modelo': 'ab',
+        'titulo': [[('PEDIDO DO ', BRANCO), ('BPC LOAS', AMARELO), (':', BRANCO)], [('QUANDO VIRA ATRASADO?', AMARELO)]],
+        'antes': ('HOJE', '45 DIAS'), 'agora': ('EM 2027', '90 DIAS'),
+        'quem': ('Mudança anunciada pela presidência do INSS', 'Ainda depende de norma', 'o acordo no STF já fala em até 90 dias pro BPC'),
+        'aviso': ('Recebeu carta de exigência?', '30 dias pra entregar os papéis'),
+        'fonte': 'Portaria DIRBEN/INSS nº 1.363/2026 (exigência)',
+        'musica': 'trilha_b_9s.wav', 'tomadas': [0, 2, 1, 3]},
 }
 
 
