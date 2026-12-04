@@ -89,3 +89,6 @@ Status conferido no Windsor: nenhum teste tinha subido em 04/12 até 11h19 (o pl
 Instagram: o "começo" travou em 2 views (subiu 1 minuto antes do "fim"); o "fim" fez 687 views, 612 pessoas, tempo médio 12 s, 1 seguidor. TikTok: começo 128 views, 7,0 s, 1,4% até o fim; fim 571 views, 7,8 s, 1,8%, 4 seguidores; nos dois a maioria sai aos 2 s, antes da chamada. No TikTok a posição da chamada não mudou a retenção; no Instagram a resposta fica pro par do Dezembro, postado em dias diferentes no mesmo horário.
 Correção: o 0:04 do topo da tela de estatísticas do Instagram é o relógio do vídeo, não o tempo médio. O tempo médio vem do Windsor (media_reel_avg_watch_time): Prazo 90 dias 29 s, Filho casado V2 16 s, A idade chegou "fim" 12 s.
 
+
+### Reel normal 04/12: alerta conta e cartão (gravação 20261130_104012)
+Aprovado pelo Nygard às 16h51 e postado às 16h55 no Instagram (media 18111982664632882), TikTok e Facebook (Público, sem rótulo de IA, sem turbinar), com a capa padrão (manchete "Pare de fazer essas 2 coisas"). Ficaram fora os 2 trechos sem fonte (Receita "em cima dos CPF" e "notificação à Previdência / benefício suspenso"). Nota do gancho: 34,8 (tamanho: a primeira frase tem 26 palavras).
